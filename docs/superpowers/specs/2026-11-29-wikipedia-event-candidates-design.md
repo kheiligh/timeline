@@ -18,9 +18,9 @@ The `--silent` flag suppresses npm's own output so stdout contains only JSON. Ea
 
 ## Discovery and deduplication
 
-Use the Wikipedia Action API's `list=categorymembers` query with one configured English Wikipedia root category per continent: `Category:History of Africa`, `Category:History of Asia`, `Category:History of Europe`, `Category:History of North America`, `Category:History of South America`, and `Category:History of Oceania`. Enumerate the root's direct article members and its immediate subcategories, then enumerate article members of those subcategories. Do not traverse deeper. Keep root category names in a local per-continent configuration so they can be adjusted as needed.
+Use the Wikipedia Action API's `list=categorymembers` query with configured English Wikipedia root categories per continent. The initial roots are `Category:History of Africa`, `Category:History of Asia`, `Category:History of Europe`, `Category:History of North America`, and `Category:History of South America`. Oceania uses `Category:History of Oceania`, `Category:History of Australia`, `Category:History of New Zealand`, `Category:History of Fiji`, `Category:History of Papua New Guinea`, `Category:History of Polynesia`, `Category:History of Melanesia`, and `Category:History of Micronesia`. Enumerate each root's direct article members and its immediate subcategories, then enumerate article members of those subcategories. Do not traverse deeper. Keep root category names in a local per-continent configuration so they can be adjusted as needed.
 
-Follow API continuation tokens and process categories serially until the selected continent has 100 candidates or the root and its immediate subcategories are exhausted. Request article pages only (namespace 0; no category or file pages) when collecting candidates. Normalize titles and existing `wikipediaSlug` values consistently, and exclude slugs already present in any of the six event arrays. Also de-duplicate candidates found in multiple categories.
+Follow API continuation tokens and process roots and their subcategories serially until the selected continent has 100 candidates or all configured roots and their immediate subcategories are exhausted. Request article pages only (namespace 0; no category or file pages) when collecting candidates. Normalize titles and existing `wikipediaSlug` values consistently, and exclude slugs already present in any of the six event arrays. Also de-duplicate candidates found in multiple categories.
 
 Candidates are article leads, not verified historical events. The API does not provide the required `year`, `significance`, and `tags` reliably; people will verify facts and author complete `TimelineEvent` objects before adding them to the appropriate array.
 
@@ -28,7 +28,7 @@ Candidates are article leads, not verified historical events. The API does not p
 
 Use serial requests, a descriptive User-Agent that includes the project URL as contact information, and `maxlag`. Throttle between requests; on HTTP 429/503 or MediaWiki transient/rate-limit errors, honor `Retry-After` when provided and otherwise use bounded exponential backoff. No authentication is needed for these read-only requests.
 
-Reject an invalid continent ID before making network requests and show valid IDs. Fail explicitly on API/network errors or malformed responses. If all configured categories are exhausted before 100 unseen articles are found, report the actual count and return only the candidates found; do not pad or claim the requested batch is complete.
+Reject an invalid continent ID before making network requests and show valid IDs. Fail explicitly on API/network errors or malformed responses. If all configured roots and subcategories are exhausted before 100 unseen articles are found, report the actual count and return only the candidates found; do not pad or claim the requested batch is complete.
 
 ## Validation
 
