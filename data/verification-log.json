@@ -31,6 +31,14 @@
 		],
 		"status": "ok"
 	},
+	"africa-african-children-conference": {
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": [
+			"https://en.wikipedia.org/wiki/International_Conference_on_African_Children"
+		],
+		"status": "unverified"
+	},
 	"africa-african-union": {
 		"lastChecked": "2026-11-21",
 		"note": "Core year and claims consistent with the article.",
@@ -168,6 +176,14 @@
 		],
 		"status": "ok"
 	},
+	"africa-bantu-kinema": {
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": [
+			"https://en.wikipedia.org/wiki/Bantu_Educational_Kinema_Experiment"
+		],
+		"status": "unverified"
+	},
 	"africa-benin": {
 		"lastChecked": "2026-11-21",
 		"note": "Core year and claims consistent with the article.",
@@ -225,6 +241,14 @@
 		],
 		"status": "ok"
 	},
+	"africa-brussels-act": {
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": [
+			"https://en.wikipedia.org/wiki/Brussels_Conference_Act_of_1890"
+		],
+		"status": "unverified"
+	},
 	"africa-cape-colony": {
 		"lastChecked": "2026-11-21",
 		"note": "Core year and claims consistent with the article.",
@@ -264,6 +288,14 @@
 			"https://en.wikipedia.org/wiki/Cleopatra"
 		],
 		"status": "ok"
+	},
+	"africa-concp": {
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": [
+			"https://en.wikipedia.org/wiki/Conference_of_Nationalist_Organizations_of_the_Portuguese_Colonies"
+		],
+		"status": "unverified"
 	},
 	"africa-congo-free-state": {
 		"lastChecked": "2026-11-21",
@@ -632,6 +664,22 @@
 			"https://en.wikipedia.org/wiki/Lalibela"
 		],
 		"status": "ok"
+	},
+	"africa-latin-africa": {
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": [
+			"https://en.wikipedia.org/wiki/United_States_of_Latin_Africa"
+		],
+		"status": "unverified"
+	},
+	"africa-leo-africa": {
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": [
+			"https://en.wikipedia.org/wiki/Description_of_Africa_(1550_book)"
+		],
+		"status": "unverified"
 	},
 	"africa-liberia": {
 		"lastChecked": "2026-11-21",

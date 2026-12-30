@@ -1508,5 +1508,75 @@ export const africaEvents: TimelineEvent[] = [
 			"Only around 15% of African trade is with other African countries. The AfCFTA is a bet that integration, not raw-material exports, is the path to prosperity.",
 		wikipediaSlug: 'African_Continental_Free_Trade_Area',
 		tags: ['trade', 'economics', 'politics']
+	},
+	{
+		id: 'africa-brussels-act',
+		title: 'Brussels Anti-Slavery Act',
+		year: 1890,
+		description:
+			'Signed in Brussels on 2 July 1890, the convention sought to end the slave trade into Africa and bar the supply of firearms, ammunition, and spirits to the continent. It took effect in 1891.',
+		significance:
+			'The same powers that partitioned Africa at Berlin met again to legislate its fate — but the act policed the trade and arms fueling the conquest rather than the conquest itself.',
+		wikipediaSlug: 'Brussels_Conference_Act_of_1890',
+		tags: ['colonialism', 'slavery', 'law'],
+		related: ['africa-berlin-conference']
+	},
+	{
+		id: 'africa-leo-africa',
+		title: 'Leo Africanus Describes Africa',
+		year: 1550,
+		description:
+			'Leo Africanus, a Moorish traveler captured and enslaved, then baptized and freed by the Pope, dictated his firsthand geography of Africa in Italian. Ramusio published it in Venice in 1550 — the first detailed European account of the Barbary Coast and the gold kingdoms of sub-Saharan Africa.',
+		significance:
+			'A former slave who had lived inside the kingdoms he described gave Europe its first detailed account of the African interior — and shaped European knowledge of the continent for generations.',
+		wikipediaSlug: 'Description_of_Africa_(1550_book)',
+		tags: ['exploration', 'culture']
+	},
+	{
+		id: 'africa-african-children-conference',
+		title: 'Conference on the African Child',
+		year: 1931,
+		description:
+			'The International Save the Children Union held its Conference on the African Child in Geneva in June 1931, on infant mortality, child labor, and education. Only five Africans attended — including a young Jomo Kenyatta.',
+		significance:
+			'It reframed how missionaries and humanitarians saw African childhood, and gave a handful of Africans — Kenyatta among them — a rare platform to defend their own customs.',
+		wikipediaSlug: 'International_Conference_on_African_Children',
+		tags: ['society', 'education']
+	},
+	{
+		id: 'africa-bantu-kinema',
+		title: 'The Bantu Kinema Experiment',
+		year: 1935,
+		endYear: 1937,
+		description:
+			'British colonial governments and the International Missionary Council funded about 35 short educational films, shown by mobile cinemas across Tanganyika, Kenya, Uganda, and Rhodesia. The silent films taught hygiene, cash-crop farming, and the prestige of British rule.',
+		significance:
+			'One of the first experiments in using film as a tool of colonial governance — persuasion delivered by the very powers it taught Africans to accept.',
+		wikipediaSlug: 'Bantu_Educational_Kinema_Experiment',
+		tags: ['education', 'technology', 'colonialism']
+	},
+	{
+		id: 'africa-latin-africa',
+		title: 'Boganda Proposes Latin Africa',
+		year: 1957,
+		description:
+			'Central African politician Barthélémy Boganda called for a union of Romance-language-speaking states, from Angola to Rwanda, as a counterweight to the British-influenced south. The idea died when Boganda was killed in a plane crash in 1959.',
+		significance:
+			'A forgotten rival to pan-Africanism — unity along language lines rather than liberation — and it vanished with its author two years later.',
+		wikipediaSlug: 'United_States_of_Latin_Africa',
+		tags: ['politics'],
+		related: ['africa-ghana-independence']
+	},
+	{
+		id: 'africa-concp',
+		title: 'Portuguese Colonies Unite',
+		year: 1961,
+		description:
+			"Guinea-Bissau's PAIGC, Angola's MPLA, Mozambique's UDENAMO, and São Tomé's MLSTP met in Casablanca and founded the Conference of Nationalist Organizations of the Portuguese Colonies.",
+		significance:
+			"The coalition bound the movements that fought Portugal's longest colonial wars, shaping the independence of four countries.",
+		wikipediaSlug: 'Conference_of_Nationalist_Organizations_of_the_Portuguese_Colonies',
+		tags: ['independence', 'politics', 'colonialism'],
+		related: ['africa-independence']
 	}
 ];
