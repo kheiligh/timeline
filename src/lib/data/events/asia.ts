@@ -1560,5 +1560,50 @@ export const asiaEvents: TimelineEvent[] = [
 		wikipediaSlug: 'COVID-19_pandemic',
 		tags: ['pandemic', 'medicine', 'science'],
 		related: ['europe-spanish-flu', 'africa-ebola']
+	},
+	{
+		id: 'asia-dong-yin',
+		title: 'Battle of Dong-Yin',
+		year: 1965,
+		description:
+			"On 1 May 1965, warships of the Republic of China and the People's Liberation Army fought a naval battle around Dongyin island off Fukien. Both sides claimed victory.",
+		significance:
+			'A rare direct fleet clash between Beijing and Taipei during the Cold War, fought over the offshore islands retained by the ROC.',
+		wikipediaSlug: 'Battle_of_Dong-Yin',
+		tags: ['war', 'china'],
+		related: ['asia-prc']
+	},
+	{
+		id: 'asia-ruisui-earthquake',
+		title: 'Ruisui Earthquake',
+		year: 1972,
+		description:
+			'A magnitude 7.2 earthquake near Ruisui, Hualien County struck on April 24, 1972, killing five and destroying the Ruisui Bridge. It slipped the Ruisui segment of the Longitudinal Valley Fault.',
+		significance:
+			'One of the stronger shocks on the Longitudinal Valley Fault, the plate boundary running down eastern Taiwa, which keeps generating earthquakes.',
+		wikipediaSlug: '1972_Ruisui_earthquake',
+		tags: ['environment']
+	},
+	{
+		id: 'asia-nantou-earthquake',
+		title: 'Nantou Earthquake',
+		year: 2013,
+		description:
+			'A magnitude 6.2 earthquake centered in Nantou County, near Sun Moon Lake, hit central Taiwa on June 2, 2013, killing five. It was felt as far as Hong Kong and Guangdong.',
+		significance:
+			'It struck little over two months after another large quake nearby, showing how active the faults of central Taiwa remain.',
+		wikipediaSlug: 'June_2013_Nantou_earthquake',
+		tags: ['environment']
+	},
+	{
+		id: 'asia-malino-declaration',
+		title: 'Malino Peace Declaration',
+		year: 2001,
+		description:
+			'On December 20, 2001, Indonesia brokered the Malino Declaration in South Sulawesi, uniting Christian and Muslim leaders to end the Poso communal conflict that had run since 1998. Jusuf Kalla chaired the talks.',
+		significance:
+			'A peace accord that ended years of communal violence in Poso and became a model for conflict resolution in Indonesia.',
+		wikipediaSlug: 'Malino_I_Declaration',
+		tags: ['politics', 'religion']
 	}
 ];

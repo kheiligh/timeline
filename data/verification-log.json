@@ -1115,5 +1115,29 @@
 		"sources": [
 			"https://en.wikipedia.org/wiki/Assada_Massacre"
 		]
+	},
+	"asia-dong-yin": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": ["https://en.wikipedia.org/wiki/Battle_of_Dong-Yin"]
+	},
+	"asia-ruisui-earthquake": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": ["https://en.wikipedia.org/wiki/1972_Ruisui_earthquake"]
+	},
+	"asia-nantou-earthquake": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": ["https://en.wikipedia.org/wiki/June_2013_Nantou_earthquake"]
+	},
+	"asia-malino-declaration": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": ["https://en.wikipedia.org/wiki/Malino_I_Declaration"]
 	}
 }
