@@ -1262,5 +1262,17 @@ export const oceaniaEvents: TimelineEvent[] = [
 		wikipediaSlug: 'Australia–Tuvalu_relations#Australia–Tuvalu_Falepili_Union',
 		tags: ['environment', 'migration', 'politics'],
 		related: ['europe-paris-agreement']
+	},
+	{
+		id: 'oceania-german-spanish-treaty',
+		title: 'German–Spanish Treaty',
+		year: 1899,
+		description:
+			'In 1899, Spain sold to Germany, for 25 million pesetas, the majority of its Pacific possessions that it had not lost in the Spanish–American War.',
+		significance:
+			"The sale brought Germany into the western Pacific as a colonial power, reshaping the regional map until those islands were lost in World War I.",
+		wikipediaSlug: 'German–Spanish_Treaty_(1899)',
+		tags: ['politics', 'colonialism'],
+		related: ['na-spanish-american-war']
 	}
 ];
