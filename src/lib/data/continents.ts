@@ -14,7 +14,7 @@ export const continents: Continent[] = [
 		id: 'africa',
 		name: 'Africa',
 		shortName: 'Africa',
-		color: '#E8A045',
+		color: '#F0B465',
 		activityKeyframes: [
 			{ year: -3_000_000, score: 90 },
 			{ year: -2_000_000, score: 85 },
@@ -45,7 +45,7 @@ export const continents: Continent[] = [
 		id: 'asia',
 		name: 'Asia',
 		shortName: 'Asia',
-		color: '#C85A5A',
+		color: '#EF8D83',
 		activityKeyframes: [
 			{ year: -3_000_000, score: 15 },
 			{ year: -2_000_000, score: 30 },
@@ -76,7 +76,7 @@ export const continents: Continent[] = [
 		id: 'europe',
 		name: 'Europe',
 		shortName: 'Europe',
-		color: '#5A7EC8',
+		color: '#86A9EE',
 		activityKeyframes: [
 			{ year: -3_000_000, score: 5 },
 			{ year: -1_000_000, score: 12 },
@@ -103,10 +103,34 @@ export const continents: Continent[] = [
 		events: byYear(europeEvents)
 	},
 	{
+		id: 'oceania',
+		name: 'Oceania',
+		shortName: 'Oceania',
+		color: '#C690E6',
+		activityKeyframes: [
+			{ year: -3_000_000, score: 5 },
+			{ year: -65_000, score: 32 },
+			{ year: -50_000, score: 42 },
+			{ year: -40_000, score: 48 },
+			{ year: -10_000, score: 45 },
+			{ year: -3_500, score: 50 },
+			{ year: -1_500, score: 55 },
+			{ year: 1000, score: 52 },
+			{ year: 1300, score: 50 },
+			{ year: 1700, score: 28 },
+			{ year: 1788, score: 22 },
+			{ year: 1850, score: 32 },
+			{ year: 1900, score: 38 },
+			{ year: 1960, score: 48 },
+			{ year: 2026, score: 55 }
+		],
+		events: byYear(oceaniaEvents)
+	},
+	{
 		id: 'north-america',
 		name: 'N. America',
 		shortName: 'N.Am',
-		color: '#5AC87A',
+		color: '#76D395',
 		activityKeyframes: [
 			{ year: -3_000_000, score: 5 },
 			{ year: -15_000, score: 22 },
@@ -131,7 +155,7 @@ export const continents: Continent[] = [
 		id: 'south-america',
 		name: 'S. America',
 		shortName: 'S.Am',
-		color: '#5AC8B8',
+		color: '#6CD3C6',
 		activityKeyframes: [
 			{ year: -3_000_000, score: 5 },
 			{ year: -15_000, score: 18 },
@@ -150,29 +174,5 @@ export const continents: Continent[] = [
 			{ year: 2026, score: 65 }
 		],
 		events: byYear(southAmericaEvents)
-	},
-	{
-		id: 'oceania',
-		name: 'Oceania',
-		shortName: 'Oceania',
-		color: '#A85AC8',
-		activityKeyframes: [
-			{ year: -3_000_000, score: 5 },
-			{ year: -65_000, score: 32 },
-			{ year: -50_000, score: 42 },
-			{ year: -40_000, score: 48 },
-			{ year: -10_000, score: 45 },
-			{ year: -3_500, score: 50 },
-			{ year: -1_500, score: 55 },
-			{ year: 1000, score: 52 },
-			{ year: 1300, score: 50 },
-			{ year: 1700, score: 28 },
-			{ year: 1788, score: 22 },
-			{ year: 1850, score: 32 },
-			{ year: 1900, score: 38 },
-			{ year: 1960, score: 48 },
-			{ year: 2026, score: 55 }
-		],
-		events: byYear(oceaniaEvents)
 	}
 ];

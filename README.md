@@ -70,3 +70,24 @@ npm run --silent fetch:events -- north-america > north-america-candidates.json
 ```
 
 Candidates exclude Wikipedia slugs already present in the event arrays. They are article leads, not complete `TimelineEvent` records; verify and curate the historical facts before adding events.
+
+## Testing
+
+```sh
+npm run test:unit   # Vitest: data lookups, history rules, page metadata (fast)
+npm run test:e2e    # Playwright: builds the site, then drives it at desktop and phone sizes
+npm test            # both
+npm run check       # type check
+```
+
+Unit tests sit next to the code they cover (`*.test.ts` under `src/`); browser tests are in `tests/`.
+If Playwright's own browser isn't installed, point it at another Chromium with
+`PLAYWRIGHT_CHROMIUM_PATH=/path/to/chrome npm run test:e2e`.
+To test a deployed site instead of a local build, set the base URL:
+`PLAYWRIGHT_BASE_URL=https://timeline-inky-five.vercel.app npm run test:e2e`.
+
+## Event links
+
+Every event has a shareable address, `/event/<id>`, where the id is the one in `src/lib/data/events/`.
+Those ids are now public: if one ever has to change, add the old id to `src/lib/data/redirects.ts`
+so existing links keep working.
