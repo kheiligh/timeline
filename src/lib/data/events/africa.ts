@@ -1587,7 +1587,7 @@ export const africaEvents: TimelineEvent[] = [
 		description:
 			'During the caliphate of Umar ibn al-Khattab (634–644), Rashidun armies absorbed Iraq, Iran, Syria, and Egypt, stripping most of the Byzantine and Sasanian empires of their territory. Historians estimate more than 4,050 cities were conquered in his reign.',
 		significance:
-			"Umar's caliphate broke Byzantium and Sassanid Persia, the two great powers of the Near East, and opened Egypt and the Maghreb to Arab caliphal rule.",
+			"Umar's caliphate broke Byzantium and Sassanid Persia, the two great powers of the Near East, and opened Egypt to Arab caliphal rule. His armies reached the Maghreb, but Umar ordered them to halt and consolidate Egypt.",
 		wikipediaSlug: 'Rashidun_conquests_under_Umar',
 		tags: ['war', 'religion', 'empire'],
 		related: ['africa-arab-conquest-egypt']

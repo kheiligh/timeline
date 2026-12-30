@@ -32,12 +32,12 @@
 		"status": "ok"
 	},
 	"africa-african-children-conference": {
-		"lastChecked": "2026-12-29",
-		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"lastChecked": "2026-12-30",
+		"note": "Verified against 'International Conference on African Children': Geneva June 1931, Save the Children Union, infant mortality/child labour/education focus, five African participants incl. Kenyatta all match.",
 		"sources": [
 			"https://en.wikipedia.org/wiki/International_Conference_on_African_Children"
 		],
-		"status": "unverified"
+		"status": "ok"
 	},
 	"africa-african-union": {
 		"lastChecked": "2026-11-21",
@@ -144,9 +144,9 @@
 		"status": "ok"
 	},
 	"africa-assada-massacre": {
-		"status": "unverified",
-		"lastChecked": "2026-12-29",
-		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"status": "ok",
+		"lastChecked": "2026-12-30",
+		"note": "Verified against 'Assada Massacre': Malagasy attack on the English slave ship Bauden and its shore party at Nosy Be (Assada Island) in 1686 matches the article.",
 		"sources": [
 			"https://en.wikipedia.org/wiki/Assada_Massacre"
 		]
@@ -185,12 +185,12 @@
 		"status": "ok"
 	},
 	"africa-bantu-kinema": {
-		"lastChecked": "2026-12-29",
-		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"lastChecked": "2026-12-30",
+		"note": "Verified against 'Bantu Educational Kinema Experiment': ~35 silent films 1935-1937, mobile cinemas, IMC/colonial funding, hygiene/cash-crop/prestige-of-British-rule teachings all match.",
 		"sources": [
 			"https://en.wikipedia.org/wiki/Bantu_Educational_Kinema_Experiment"
 		],
-		"status": "unverified"
+		"status": "ok"
 	},
 	"africa-benin": {
 		"lastChecked": "2026-11-21",
@@ -250,12 +250,12 @@
 		"status": "ok"
 	},
 	"africa-brussels-act": {
-		"lastChecked": "2026-12-29",
-		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"lastChecked": "2026-12-30",
+		"note": "Verified against 'Brussels Conference Act of 1890': signed 2 July 1890, entered into force 1891, and provisions (slave trade, firearms/ammunition/spirits) all match.",
 		"sources": [
 			"https://en.wikipedia.org/wiki/Brussels_Conference_Act_of_1890"
 		],
-		"status": "unverified"
+		"status": "ok"
 	},
 	"africa-cape-colony": {
 		"lastChecked": "2026-11-21",
@@ -298,12 +298,12 @@
 		"status": "ok"
 	},
 	"africa-concp": {
-		"lastChecked": "2026-12-29",
-		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"lastChecked": "2026-12-30",
+		"note": "Verified against 'Conference of Nationalist Organizations of the Portuguese Colonies': founded 18 April 1961 in Casablanca by PAIGC, MPLA, UDENAMO and MLSTP; matches.",
 		"sources": [
 			"https://en.wikipedia.org/wiki/Conference_of_Nationalist_Organizations_of_the_Portuguese_Colonies"
 		],
-		"status": "unverified"
+		"status": "ok"
 	},
 	"africa-congo-free-state": {
 		"lastChecked": "2026-11-21",
@@ -674,20 +674,20 @@
 		"status": "ok"
 	},
 	"africa-latin-africa": {
-		"lastChecked": "2026-12-29",
-		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"lastChecked": "2026-12-30",
+		"note": "Verified against 'United States of Latin Africa': Boganda's May 1957 proposal, Romance-language union, counterweight to British-influenced south, and 1959 plane-crash death all match.",
 		"sources": [
 			"https://en.wikipedia.org/wiki/United_States_of_Latin_Africa"
 		],
-		"status": "unverified"
+		"status": "ok"
 	},
 	"africa-leo-africa": {
-		"lastChecked": "2026-12-29",
-		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"lastChecked": "2026-12-30",
+		"note": "Verified against 'Description of Africa (1550 book)': Ramusio published it in Venice 1550; Leo Africanus captured/enslaved, baptized under Pope Leo X, dictated in Italian; 'first detailed European account' matches.",
 		"sources": [
 			"https://en.wikipedia.org/wiki/Description_of_Africa_(1550_book)"
 		],
-		"status": "unverified"
+		"status": "ok"
 	},
 	"africa-liberia": {
 		"lastChecked": "2026-11-21",
@@ -931,9 +931,9 @@
 		"status": "disputed"
 	},
 	"africa-rashidun-umar": {
-		"status": "unverified",
-		"lastChecked": "2026-12-29",
-		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"status": "fixed",
+		"lastChecked": "2026-12-30",
+		"note": "Verified against 'Rashidun conquests under Umar': 634-644, conquests and '4,050 cities' match. Corrected significance - Umar's armies reached the Maghreb (Tripoli, Cyrenaica) but he ordered them to halt and consolidate Egypt, so 'opened the Maghreb' was overstated.",
 		"sources": [
 			"https://en.wikipedia.org/wiki/Rashidun_conquests_under_Umar"
 		]
