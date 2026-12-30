@@ -1139,5 +1139,29 @@
 		"lastChecked": "2026-12-29",
 		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
 		"sources": ["https://en.wikipedia.org/wiki/Malino_I_Declaration"]
+	},
+	"europe-great-plague-marseille": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": ["https://en.wikipedia.org/wiki/Great_Plague_of_Marseille"]
+	},
+	"europe-quadruple-alliance": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": ["https://en.wikipedia.org/wiki/Quadruple_Alliance_(1815)"]
+	},
+	"europe-matterhorn-first-ascent": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": ["https://en.wikipedia.org/wiki/First_ascent_of_the_Matterhorn"]
+	},
+	"europe-eiger-disaster": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": ["https://en.wikipedia.org/wiki/1936_Eiger_climbing_disaster"]
 	}
 }

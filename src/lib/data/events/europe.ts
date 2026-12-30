@@ -2112,5 +2112,50 @@ export const europeEvents: TimelineEvent[] = [
 			"The war shattered Europe's post-Cold War order, revived NATO, and triggered a global energy and food crisis.",
 		wikipediaSlug: 'Russo-Ukrainian_war_(2022–present)',
 		tags: ['war', 'politics']
+	},
+	{
+		id: 'europe-great-plague-marseille',
+		title: 'Great Plague of Marseille',
+		year: 1720,
+		description:
+			'Bubonic plague reached Marseille in 1720 and killed over 100,000 people — more than half the city within two years, plus 50,000 in nearby provinces. It was the last great plague of Western Europe.',
+		significance:
+			'The final major plague outbreak in Western Europe; Marseille did not regain its pre-1720 population until 1765, closing an era of pandemics that had repeatedly reshaped the continent.',
+		wikipediaSlug: 'Great_Plague_of_Marseille',
+		tags: ['pandemic'],
+		related: ['europe-black-death']
+	},
+	{
+		id: 'europe-quadruple-alliance',
+		title: 'Quadruple Alliance',
+		year: 1815,
+		description:
+			'Austria, Prussia, Russia, and Great Britain formed the Quadruple Alliance in 1815 to counter Napoleon and the revolutionary threats of the First French Empire, fighting the War of the Seventh Coalition.',
+		significance:
+			'The monarchist powers bound together after Waterloo to defend the conservative order, shaping the 19th-century Concert of Europe.',
+		wikipediaSlug: 'Quadruple_Alliance_(1815)',
+		tags: ['war', 'politics']
+	},
+	{
+		id: 'europe-matterhorn-first-ascent',
+		title: 'First Ascent of the Matterhorn',
+		year: 1865,
+		description:
+			'On July 14, 1865, Edward Whymper reached the summit of the Matterhorn with Lord Douglas, Charles Hudson, Douglas Hadow, Michel Croz, and the Taugwalder guides. Four of the party fell to their deaths on the descent.',
+		significance:
+			'The last great Alpine peak to be climbed; the ascent and the deaths that followed closed the golden age of alpinism and made Whymper famous — and accused.',
+		wikipediaSlug: 'First_ascent_of_the_Matterhorn',
+		tags: ['exploration']
+	},
+	{
+		id: 'europe-eiger-disaster',
+		title: 'Eiger Climbing Disaster',
+		year: 1936,
+		description:
+			'In July 1936, a team of four climbers died attempting the north face of the Eiger in Switzerland.',
+		significance:
+			"One of the deadliest episodes on the Eiger north face, the cliff nicknamed the murder face that defined the lethal reputation of Alpine climbing.",
+		wikipediaSlug: '1936_Eiger_climbing_disaster',
+		tags: ['exploration']
 	}
 ];
