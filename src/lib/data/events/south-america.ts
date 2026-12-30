@@ -1199,5 +1199,28 @@ export const southAmericaEvents: TimelineEvent[] = [
 			"Scientists warn the Amazon is nearing a tipping point where it could turn into savanna — with enormous consequences for the global climate.",
 		wikipediaSlug: '2019_Amazon_rainforest_wildfires',
 		tags: ['environment', 'politics']
+	},
+	{
+		id: 'sa-angamos',
+		title: 'Battle of Angamos',
+		year: 1879,
+		description:
+			'On October 8, 1879, Chilean armored frigates battered and captured the Peruvian monitor Huáscar at Punta Angamos during the War of the Pacific. The monitor was under Rear Admiral Miguel Grau.',
+		significance:
+			'The loss of Huáscar broke serious Peruvian naval resistance and gave Chile command of the Pacific during the War of the Pacific.',
+		wikipediaSlug: 'Battle_of_Angamos',
+		tags: ['war'],
+		related: ['sa-war-of-the-pacific']
+	},
+	{
+		id: 'sa-caseros',
+		title: 'Battle of Caseros',
+		year: 1852,
+		description:
+			'On February 3, 1852, a Grand Army of Argentine provinces, Brazil, and Uruguay defeated Juan Manuel de Rosas near El Palomar, Argentina. Rosas fled to Britain.',
+		significance:
+			'The defeat of Rosas opened a new phase in Argentina: Urquiza sponsored the 1853 constitution and became its first constitutional president in 1854.',
+		wikipediaSlug: 'Battle_of_Caseros',
+		tags: ['war', 'politics']
 	}
 ];
