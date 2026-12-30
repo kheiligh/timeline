@@ -1099,5 +1099,21 @@
 			"https://en.wikipedia.org/wiki/Slavery_in_Zanzibar"
 		],
 		"note": "Manual follow-up to PR #3. Slug changed from the Sultanate (1856-1964) article. \"In 1840, Said moved his capital from Muscat to Stone Town in Zanzibar.\" Slavery in Zanzibar: \"upwards of 7,000 Slaves would have to be imported annually\" (higher in some years), so \"tens of thousands\" softened to \"thousands\"."
+	},
+	"africa-rashidun-umar": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": [
+			"https://en.wikipedia.org/wiki/Rashidun_conquests_under_Umar"
+		]
+	},
+	"africa-assada-massacre": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": [
+			"https://en.wikipedia.org/wiki/Assada_Massacre"
+		]
 	}
 }

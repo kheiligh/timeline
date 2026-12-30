@@ -1578,5 +1578,29 @@ export const africaEvents: TimelineEvent[] = [
 		wikipediaSlug: 'Conference_of_Nationalist_Organizations_of_the_Portuguese_Colonies',
 		tags: ['independence', 'politics', 'colonialism'],
 		related: ['africa-independence']
+	},
+	{
+		id: 'africa-rashidun-umar',
+		title: 'Rashidun Conquests under Umar',
+		year: 634,
+		endYear: 644,
+		description:
+			'During the caliphate of Umar ibn al-Khattab (634–644), Rashidun armies absorbed Iraq, Iran, Syria, and Egypt, stripping most of the Byzantine and Sasanian empires of their territory. Historians estimate more than 4,050 cities were conquered in his reign.',
+		significance:
+			"Umar's caliphate broke Byzantium and Sassanid Persia, the two great powers of the Near East, and opened Egypt and the Maghreb to Arab caliphal rule.",
+		wikipediaSlug: 'Rashidun_conquests_under_Umar',
+		tags: ['war', 'religion', 'empire'],
+		related: ['africa-arab-conquest-egypt']
+	},
+	{
+		id: 'africa-assada-massacre',
+		title: 'Assada Massacre',
+		year: 1686,
+		description:
+			'Local Malagasy inhabitants of Nosy Be, then called Assada Island, attacked the crew and shore party of the English slave ship Bauden in 1686.',
+		significance:
+			'An early flashpoint of the Indian Ocean slave trade, where coastal East African powers clashed with European traders.',
+		wikipediaSlug: 'Assada_Massacre',
+		tags: ['slavery', 'war']
 	}
 ];
