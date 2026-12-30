@@ -1257,5 +1257,38 @@ export const northAmericaEvents: TimelineEvent[] = [
 			"AI systems that write, code, and reason became everyday tools, raising open questions about work, knowledge, and power that are still unfolding.",
 		wikipediaSlug: 'ChatGPT',
 		tags: ['technology', 'science']
+	},
+	{
+		id: 'na-football-war',
+		title: 'Football War',
+		year: 1969,
+		description:
+			'El Salvador attacked Honduras on July 14, 1969. Tensions had risen after rioting during World Cup qualifying matches, giving the war its nickname. The OAS negotiated a cease-fire on July 18.',
+		significance:
+			'A brief war with lasting consequences — mass emigration and repression that helped set the stage for the Salvadoran Civil War a decade later.',
+		wikipediaSlug: 'Football_War',
+		tags: ['war', 'politics']
+	},
+	{
+		id: 'na-clayton-bulwer',
+		title: 'Clayton–Bulwer Treaty',
+		year: 1850,
+		description:
+			'Signed in 1850, the United States and Britain agreed neither would build a canal through Central America without the consent of the other, fortify, or colonize in the region, and would keep any canal neutral for all shipping. It lasted until 1901.',
+		significance:
+			'It defused Anglo-American rivalry over Central America and the route of an interoceanic canal, though the US later superseded it.',
+		wikipediaSlug: 'Clayton–Bulwer_Treaty',
+		tags: ['politics', 'law']
+	},
+	{
+		id: 'na-esquipulas',
+		title: 'Esquipulas Peace Accords',
+		year: 1987,
+		description:
+			'The presidents of five Central American nations signed the Esquipulas II Accord on August 7, 1987, committing to national reconciliation, free elections, and cutting support to irregular forces. It built on the Contadora process of the mid-1980s.',
+		significance:
+			'A regional framework that helped end the civil wars of Guatemala, El Salvador, and Nicaragua and anchored the return to democracy across Central America.',
+		wikipediaSlug: 'Esquipulas_Peace_Agreement',
+		tags: ['politics']
 	}
 ];

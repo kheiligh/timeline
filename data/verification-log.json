@@ -1163,5 +1163,23 @@
 		"lastChecked": "2026-12-29",
 		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
 		"sources": ["https://en.wikipedia.org/wiki/1936_Eiger_climbing_disaster"]
+	},
+	"na-football-war": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": ["https://en.wikipedia.org/wiki/Football_War"]
+	},
+	"na-clayton-bulwer": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": ["https://en.wikipedia.org/wiki/Clayton%E2%80%93Bulwer_Treaty"]
+	},
+	"na-esquipulas": {
+		"status": "unverified",
+		"lastChecked": "2026-12-29",
+		"note": "Auto-curated from Wikipedia candidates on 2026-12-29; needs human fact-check.",
+		"sources": ["https://en.wikipedia.org/wiki/Esquipulas_Peace_Agreement"]
 	}
 }
