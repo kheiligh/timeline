@@ -54,3 +54,19 @@ npm run build
 You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+
+## Fetching event candidates
+
+Fetch up to 100 new Wikipedia article candidates for a continent:
+
+```sh
+npm run --silent fetch:events -- africa
+```
+
+Use one of these continent IDs: `africa`, `asia`, `europe`, `north-america`, `south-america`, or `oceania`. The script prints JSON to stdout and does not modify event files. Redirect the output to save it for manual review:
+
+```sh
+npm run --silent fetch:events -- north-america > north-america-candidates.json
+```
+
+Candidates exclude Wikipedia slugs already present in the event arrays. They are article leads, not complete `TimelineEvent` records; verify and curate the historical facts before adding events.

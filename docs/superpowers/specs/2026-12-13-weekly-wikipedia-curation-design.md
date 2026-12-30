@@ -55,9 +55,10 @@ self-contained prompt to this session. The agent then, for each continent
 - npm script: `fetch:excerpts` →
   `node --experimental-strip-types --no-warnings scripts/fetch-article-excerpts.ts`
 - Usage: `npm run fetch:excerpts -- "Title A" "Title B" ...`
-- API: `action=query`, `prop=excerpts`, `explaintext=1`, `exintro=1`,
+- API: `action=query`, `prop=extracts`, `explaintext=1`, `exintro=1`,
   `titles=<A|B|...>`, up to 50 titles per request, `format=json`,
-  `formatversion=2`, `maxlag=5`.
+  `formatversion=2`, `maxlag=5`. The article intro comes back in the `extract`
+  field.
 - Throttling: shared 1s minimum interval between requests (same `lastRequestAt`
   pattern as `fetch-event-candidates.ts`), `MAX_RETRIES=5`, backoff 1s → 60s,
   honors `Retry-After`, retries 429/503 and maxlag/ratelimited/readonly error codes.
